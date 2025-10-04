@@ -1,0 +1,20 @@
+#heading{
+    text-align: center;
+}
+
+#message{
+    font-size: 30px;
+}
+
+#clickbtn, #resetbtn{
+    height: 90px;
+    width: auto;
+    padding-right: 100px;
+    padding-left: 100px;
+    margin: 20px;
+}
+
+#clickbtn:hover, #resetbtn:hover{
+    background-color: aqua;
+    cursor: pointer;
+}
